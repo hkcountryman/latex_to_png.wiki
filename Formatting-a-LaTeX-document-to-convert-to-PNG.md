@@ -13,21 +13,13 @@ This defines the type of document we'll be making. The Comprehensive TeX Archive
 ```
 This command changes the page style for the current page. This is necessary because ltxpng creates a PDF before turning the contents into a PNG. (It is assumed you won't need more than one page per image.) The empty argument indicates that we don't want page numbers. If we left it out, the contents of the PDF would be whatever math you format at the top of the page as well as a page number all the way at the bottom of the page. Cropping it to contents would make for a huge image with a lot of blank space in the middle and an unwanted page number at the bottom.
 ```
-\usepackage{relsize}
-```
-Here we import a package that allows us to resize the text we generate. Check out the [documentation](http://tug.ctan.org/tex-archive/macros/latex/contrib/relsize/relsize-doc.pdf).
-```
 % Import packages:
 ```
-This is simply a comment, like anything else that begins with a ```%```. It lets users know they can import packages besides relsize in the text box that follows. It is vital that this comment not be removed because the program looks for it when parsing existing files in order to reopen them in the GUI (see the [source code](https://github.com/hkcountryman/latex_to_png/blob/5dab3503b26d8218ba80549597d5bd99bc15de68/latex_to_png/file_IO.py#L64)).
+This is simply a comment, like anything else that begins with a ```%```. It lets users know they can import packages in the text box that follows (using ```\usepackage{package name here}```). It is vital that this comment not be removed because the program looks for it when parsing existing files in order to reopen them in the GUI (see the [source code](https://github.com/hkcountryman/latex_to_png/blob/5dab3503b26d8218ba80549597d5bd99bc15de68/latex_to_png/file_IO.py#L64)).
 ```
 \begin{document}
 ```
 Now the preamble is over. This tag indicates the beginning of all the stuff that will actually be rendered—namely, your math. This is another critical line that must not be deleted, not only because we can't do much if we never begin our document, but because the program looks for this line while parsing existing files.
-```
-\relscale{4}
-```
-Here is where we get to use the relsize package. This scales all the text up by a factor of 4 so that the generated PNGs aren't painfully small.
 ```
 % Enter math mode as desired:
 ```
