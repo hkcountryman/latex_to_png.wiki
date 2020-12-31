@@ -27,7 +27,7 @@ Now the preamble is over. This tag indicates the beginning of all the stuff that
 ```
 \relscale{4}
 ```
-Here is where we get to use the relsize package. This scales all the text up by a factor of 4 so that the generated PNGs are a higher resolution.
+Here is where we get to use the relsize package. This scales all the text up by a factor of 4 so that the generated PNGs aren't painfully small.
 ```
 % Enter math mode as desired:
 ```
