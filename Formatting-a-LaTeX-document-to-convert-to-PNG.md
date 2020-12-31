@@ -1,6 +1,6 @@
 If you've checked out the ltxpng GUI, you've probably noticed it enforces a specific preamble and certain formatting commands for any .tex file it creates:
 
-![gui](../assets/gui.png?raw=true)
+![gui](https://github.com/hkcountryman/latex_to_png/blob/assets/gui.png)
 
 An explanation for each command follows.
 
