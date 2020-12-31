@@ -1,7 +1,7 @@
 ## Analysis of setup.sh: Dependencies
 
 ### What setup.sh does on Debian Linux
-The reason this program only runs on Debian-based Linux is its dependencies. The [setup.sh script](https://github.com/hkcountryman/latex_to_png/blob/main/setup.sh) uses the Debian package manager apt to install the following:
+The primary reason this program only runs on Debian-based Linux is its dependencies. Sure, some of the code would need to be rewritten to work on Windows or OSX, but I wrote it to work on Linux because I wanted to take advantage of the Debian package manager apt. The [setup.sh script](https://github.com/hkcountryman/latex_to_png/blob/main/setup.sh) uses apt to install the following:
   - [python3-tk](https://packages.ubuntu.com/search?keywords=python3-tk&searchon=names&exact=1&suite=all&section=all): So we can use Tkinter for the GUI. I'm gonna be honest; I had a terrible time getting this working but that's probably just poor Googling on my part.
   - [poppler-utils](https://packages.ubuntu.com/search?keywords=poppler-utils&searchon=names&exact=1&suite=all&section=all): To manipulate PDFs.
   - [texlive-latex-base](https://packages.ubuntu.com/search?keywords=texlive-latex-base&searchon=names&exact=1&suite=all&section=all): Most basic LaTeX packages.
