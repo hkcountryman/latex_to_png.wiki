@@ -36,4 +36,4 @@ Another comment, and once again something that can't be deleted because the prog
 \end{preview}
 \end{document}
 ```
-For every ```\begin``` we must have an ```\end```. So don't delete these! The latter is also needed to parse existing files.
+For every ```\begin``` we must have an ```\end```. So don't delete these! They're also needed to parse existing files.
