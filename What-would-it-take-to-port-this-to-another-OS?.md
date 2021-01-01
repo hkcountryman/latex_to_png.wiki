@@ -40,11 +40,3 @@ So this is what enables us to call the executable from anywhere in the file syst
 
 ## The problems that would be really annoying to fix
 Basically, I execute shell commands from within my python code. Any module in which you see ```import subprocess``` up at the top is gonna have these commands. I would guess that these commands work on a Mac (that is, if the aforementioned packages work on a Mac, and can be called from the shell in the same way...) but who knows? Someone with a Mac, probably, so unfortunately not me. For Windows, though, the commands would probably have to be largely rewritten.
-
-Also, don't yell at me, but I think maybe the file paths I reference in the program won't work on Windows. I'm going to be reworking them in an update and I'll do my best to probably fix them while I'm doing that, but I will not claim that they definitely work because
-
-<ol type="a">
-  <li>the whole program doesn't even work on Windows so it's not like I'm currently testing it on Windows, and</li>
-  <li>I don't feel like booting up Windows and playing with file IO things just so I can confidently say that my program, which does not work on Windows, would probably work on Windows if I fixed all the other reasons it doesn't work on Windows.</li>
-  <li>Also it's Windows and you can't trust it to do what you want it to do.</li>
-</ol>
