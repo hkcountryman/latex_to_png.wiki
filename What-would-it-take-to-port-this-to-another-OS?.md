@@ -18,8 +18,15 @@ Looking at setup.sh, it's obvious the easiest port would be to a non-Debian-base
 I understand Windows has batch scripts instead of bash scripts. I don't know how they work. Thanks for coming to my TED Talk.
 
 Oh, and I don't know if installing any of this can be automated or if it would need lengthy manual install instructions. That's because I'm lazy and don't want to boot Windows and think about this stuff.
-  - [python3-tk](https://tkdocs.com/tutorial/install.html#installwin): This looks like the place I should have started looking when I was trying to get Tkinter working, but I have not yet tried these instructions.
-  - [poppler-utils](http://blog.alivate.com.au/poppler-windows/): I would do what [this stackoverflow user suggests](https://stackoverflow.com/a/53960829).
+  - python3-tk: If you install the latest Python from Microsoft store, it will come with Tkinter. To verify everything is working, open PowerShell to call the Tkinter test window. Your shell will look something like this:
+```
+$ python
+Python 3.9.1 (tags/v3.9.1:1e5d33e, Dec  7 2020, 17:08:21) [MSC v.1927 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import tkinter
+>>> tkinter._test()
+```
+  - [poppler-utils](http://blog.alivate.com.au/poppler-windows/): Download the latest binary from here. At the time of writing that's poppler-0.68.0_x86. Now, run 7zip as an administrator and navigate to your downloads. Select the binary and extract it to C:\Program Files. Go ahead and find the install you just extracted. Look for bin (should be something like C:\Program Files\poppler-0.68.0_x86\poppler-0.68.0\bin). Next, hit the Windows key to get the start menu and start typing "edit the system environment variables" to find the relevant control panel window. A window called "System Properties" should pop up. Click on "Environment Variables" at the bottom to open a new window. Look under "System variables" for the word "Path," highlight it, and hit the "Edit" button. In the window that pops up, hit "New" and paste the path to bin into the text field that appears. Now hit "OK" on all windows and open a new PowerShell. You should be able to call various poppler-utils commands. To test, try typing ```pdf``` into PowerShell and tab-completing. For me, it fills in ```pdfdetach.exe```.
   - [texlive stuff](https://tug.org/texlive/windows.html): Apparently this can all be installed on Windows, but it's not clear to me whether it's something that can be run from the shell, which is kind of critical. I'll probably get around to checking.
 
 ### OSX
