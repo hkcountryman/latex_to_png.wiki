@@ -1,1 +1,1 @@
-Welcome to the latex_to_png wiki!
+[See my website](https://hallecountryman.com/pages/ltxpng.html)
